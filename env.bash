@@ -160,7 +160,7 @@ toolchain_setup() {
 	local _toolchain_ver="12.3.rel1"
 	local _toolchain_ver_32="14.2.rel1"
 	local _toolchain_trg="${_trg_arch}-none-linux-gnu"
-	local _kernel_ver="6.12"
+	local _kernel_ver="6.18"
 
 	export ARM_TOOLCAIN="${TOP}/prebuilts/gcc/linux-x86/aarch64/arm-gnu-toolchain-${_toolchain_ver}-x86_64-${_toolchain_trg}"
 	export AARCH64_GCC_CROSS_COMPILE="${ARM_TOOLCAIN}/bin/${_toolchain_trg}-"
@@ -265,7 +265,7 @@ throw() {
 
 merge_restricted_extras() {
 	local _android_ver="16.0"
-	local _imx_android_ver="android-${_android_ver}.0_1.2.0"
+	local _imx_android_ver="android-${_android_ver}.0_2.0.0"
 	local _toolchain_ver="12.3.rel1"
 	local _toolchain_ver_32="14.2.rel1"
 	local _imx_rel_pkg="imx-${_imx_android_ver}"

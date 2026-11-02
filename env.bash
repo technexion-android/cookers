@@ -158,7 +158,7 @@ toolchain_setup() {
 
 	local _trg_arch="aarch64"
 	local _toolchain_ver="12.3.rel1"
-	local _toolchain_ver_32="14.2.rel1"
+	local _toolchain_ver_32="15.2.rel1"
 	local _toolchain_trg="${_trg_arch}-none-linux-gnu"
 	local _kernel_ver="6.18"
 
@@ -267,7 +267,7 @@ merge_restricted_extras() {
 	local _android_ver="16.0"
 	local _imx_android_ver="android-${_android_ver}.0_2.0.0"
 	local _toolchain_ver="12.3.rel1"
-	local _toolchain_ver_32="14.2.rel1"
+	local _toolchain_ver_32="15.2.rel1"
 	local _imx_rel_pkg="imx-${_imx_android_ver}"
 
 	wget -c -t 0 --timeout=60 --waitretry=60 https://download.technexion.com/development_resources/NXP/android/${_android_ver}/proprietary-package/${_imx_rel_pkg}.tar.gz

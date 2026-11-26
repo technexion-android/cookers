@@ -318,6 +318,12 @@ merge_restricted_extras() {
 
 	unset _imx_android_ver _toolchain_ver _toolchain_ver_32 _arm_toolchain _dest
 
+	# WA: IW416 config
+	local _conf="android_wifi_mod_para.conf"
+	wget -c -t 0 --timeout=60 --waitretry=60 https://download.technexion.com/development_resources/NXP/android/${_android_ver}/imx-firmware/${_conf}
+	mv ${_conf} ${TOP}/vendor/nxp/imx-firmware/${_conf}
+	unset _conf
+
 }
 
 get_tn_firmware() {
